@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <clipPath id="sb-clip">
+      <rect x="56" y="72" width="352" height="352" rx="56" />
+    </clipPath>
+    <filter id="sb-pen-shadow" x="-30%" y="-30%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#141432" flood-opacity="0.34" />
+    </filter>
+  </defs>
+
+  <!-- Borderless solid flat dark-indigo moodboard canvas -->
+  <g clip-path="url(#sb-clip)">
+    <rect x="56" y="72" width="352" height="352" fill="#2B2A64" />
+
+    <!-- Subtle faint dot-grid -->
+    <g fill="#8E8DF8" fill-opacity="0.16">
+      <circle cx="104" cy="120" r="4" />
+      <circle cx="164" cy="120" r="4" />
+      <circle cx="224" cy="120" r="4" />
+      <circle cx="284" cy="120" r="4" />
+      <circle cx="344" cy="120" r="4" />
+
+      <circle cx="104" cy="180" r="4" />
+      <circle cx="164" cy="180" r="4" />
+      <circle cx="224" cy="180" r="4" />
+      <circle cx="284" cy="180" r="4" />
+      <circle cx="344" cy="180" r="4" />
+
+      <circle cx="104" cy="240" r="4" />
+      <circle cx="164" cy="240" r="4" />
+      <circle cx="224" cy="240" r="4" />
+      <circle cx="284" cy="240" r="4" />
+      <circle cx="344" cy="240" r="4" />
+
+      <circle cx="104" cy="300" r="4" />
+      <circle cx="164" cy="300" r="4" />
+      <circle cx="224" cy="300" r="4" />
+      <circle cx="284" cy="300" r="4" />
+      <circle cx="344" cy="300" r="4" />
+
+      <circle cx="104" cy="360" r="4" />
+      <circle cx="164" cy="360" r="4" />
+      <circle cx="224" cy="360" r="4" />
+      <circle cx="284" cy="360" r="4" />
+      <circle cx="344" cy="360" r="4" />
+    </g>
+
+    <!-- Top-left pinned reference photo card (solid flat purple fill) -->
+    <rect x="92" y="108" width="168" height="134" rx="22" fill="#5453E0" />
+    <circle cx="216" cy="146" r="14" fill="#FFFFFF" />
+    <path d="M108 224 L152 168 L188 204 L212 178 L244 224 Z" fill="#FFFFFF" />
+
+    <!-- Bottom-left secondary layout / note card -->
+    <rect x="92" y="260" width="132" height="124" rx="22" fill="#3B3A84" />
+    <rect x="112" y="294" width="92" height="16" rx="8" fill="#8C8BF4" fill-opacity="0.72" />
+    <rect x="112" y="328" width="64" height="16" rx="8" fill="#8C8BF4" fill-opacity="0.50" />
+
+    <!-- Clean, controlled curved annotation stroke ending at the stylus nib -->
+    <path d="M244 292 C282 288 294 312 272 332" stroke="#D2E815" stroke-width="13" stroke-linecap="round" />
+  </g>
+  <rect x="57" y="73" width="350" height="350" rx="55" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2" />
+
+  <!-- Apple-Pencil-style borderless geometric stylus angled cleanly into canvas (272, 332) -->
+  <g transform="translate(272, 332) rotate(-45)" filter="url(#sb-pen-shadow)">
+    <!-- Tapered white collar cone -->
+    <polygon points="22,-11 50,-22 50,22 22,11" fill="#F0F0FF" />
+    <polygon points="22,0 50,0 50,22 22,11" fill="#C9C8F2" />
+    <!-- Sharp chartreuse nib tip -->
+    <polygon points="0,0 24,-12 24,12" fill="#D2E815" />
+    <!-- Indigo collar band -->
+    <rect x="50" y="-22" width="22" height="44" fill="#5453E0" />
+    <!-- Two-tone cool lavender-white cylindrical barrel for contrast on both light & dark themes -->
+    <path d="M72 -22 L242 -22 Q264 -22 264 0 L72 0 Z" fill="#F0F0FF" />
+    <path d="M72 0 L264 0 Q264 22 242 22 L72 22 Z" fill="#C9C8F2" />
+    <!-- Subtle edge sheen so top barrel never disappears on pure white -->
+    <path d="M22 -11 L50 -22 L242 -22 Q264 -22 264 0 Q264 22 242 22 L50 22 L22 11" stroke="#6E6DE0" stroke-opacity="0.28" stroke-width="2" />
+  </g>
+</svg>

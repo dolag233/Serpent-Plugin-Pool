@@ -6,6 +6,7 @@
   "version": "0.1.1",
   "runtimeMode": "unrestricted",
   "minSerpent": ">=0.1.0 <1.0.0",
+  "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpent.media-converter.svg",
   "name": {
     "zh-CN": "媒体转换器",
     "en": "Media Converter"

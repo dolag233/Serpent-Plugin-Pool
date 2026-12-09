@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Central borderless solid flat dark-purple media tile -->
+  <rect x="136" y="136" width="240" height="240" rx="54" fill="#2B2A64" />
+  <rect x="137" y="137" width="238" height="238" rx="53" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2" />
+
+  <!-- Optically centered crisp pure-white Play triangle -->
+  <path d="M224 202 L308 256 L224 310 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="16" stroke-linejoin="round" />
+
+  <!-- Top-right solid geometric ribbon arrow (flat purple fill) -->
+  <polygon points="244,42 272,42 244,70" fill="#D2E815" />
+  <path
+    d="M446 286
+       L446 190
+       A124 124 0 0 0 322 66
+       L244 66
+       L244 42
+       L184 83
+       L244 124
+       L244 100
+       L322 100
+       A90 90 0 0 1 412 190
+       L412 286
+       A17 17 0 0 0 446 286 Z"
+    fill="#5453E0"
+  />
+
+  <!-- Bottom-left symmetric solid geometric ribbon arrow (flat purple fill) -->
+  <polygon points="268,470 240,470 268,442" fill="#D2E815" />
+  <path
+    d="M66 226
+       L66 322
+       A124 124 0 0 0 190 446
+       L268 446
+       L268 470
+       L328 429
+       L268 388
+       L268 412
+       L190 412
+       A90 90 0 0 1 100 322
+       L100 226
+       A17 17 0 0 0 66 226 Z"
+    fill="#5453E0"
+  />
+</svg>

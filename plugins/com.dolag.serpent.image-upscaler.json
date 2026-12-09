@@ -6,6 +6,7 @@
   "version": "0.1.0",
   "runtimeMode": "unrestricted",
   "minSerpent": ">=0.1.0 <1.0.0",
+  "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpent.image-upscaler.svg",
   "name": {
     "zh-CN": "图像超分辨率",
     "en": "Image Upscaler"

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Borderless sleek solid flat dark-purple pill -->
+  <rect x="44" y="136" width="424" height="240" rx="52" fill="#2B2A64" />
+  <rect x="45" y="137" width="422" height="238" rx="51" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2" />
+
+  <!-- Unselected character (left): refined geometric 'A' -->
+  <path d="M94 308 L136 202 L178 308" stroke="#F0F0FF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="108" y1="274" x2="164" y2="274" stroke="#F0F0FF" stroke-width="18" stroke-linecap="round" />
+
+  <!-- Selected text highlight block (right): flat secondary purple -->
+  <rect x="208" y="172" width="206" height="168" rx="26" fill="#5453E0" />
+
+  <!-- Selected character inside highlight: refined geometric lowercase 'a' -->
+  <path d="M278 238 C294 220 342 220 342 250 L342 308" stroke="#FFFFFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M342 266 C318 260 274 264 274 288 C274 312 318 314 342 296" stroke="#FFFFFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Sleek chartreuse editing cursor aligned on the right edge of selection -->
+  <rect x="408" y="166" width="14" height="180" rx="7" fill="#D2E815" />
+</svg>

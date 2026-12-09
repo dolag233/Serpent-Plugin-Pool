@@ -6,6 +6,7 @@
   "version": "0.1.1",
   "runtimeMode": "unrestricted",
   "minSerpent": ">=0.2.0 <1.0.0",
+  "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpent.renamer.svg",
   "name": {
     "zh-CN": "批量重命名",
     "en": "Batch Renamer"

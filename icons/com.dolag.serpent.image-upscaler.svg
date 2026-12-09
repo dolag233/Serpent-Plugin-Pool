@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <clipPath id="up-card">
+      <rect x="64" y="64" width="384" height="384" rx="68" />
+    </clipPath>
+    <clipPath id="up-low">
+      <polygon points="64,64 64,448 448,448" />
+    </clipPath>
+    <clipPath id="up-hi">
+      <polygon points="64,64 448,64 448,448" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#up-card)">
+    <!-- Low-res half: crisp 4x4 monochrome indigo-purple mosaic (96px grid) -->
+    <g clip-path="url(#up-low)">
+      <rect x="64" y="64" width="384" height="384" fill="#232347" />
+      <rect x="64" y="64" width="96" height="96" fill="#2E2E68" />
+      <rect x="64" y="160" width="96" height="96" fill="#232347" />
+      <rect x="160" y="160" width="96" height="96" fill="#3F3FA4" />
+      <rect x="64" y="256" width="96" height="96" fill="#2E2E68" />
+      <rect x="160" y="256" width="96" height="96" fill="#5453E0" />
+      <rect x="256" y="256" width="96" height="96" fill="#2E2E68" />
+      <rect x="64" y="352" width="96" height="96" fill="#3F3FA4" />
+      <rect x="160" y="352" width="96" height="96" fill="#232347" />
+      <rect x="256" y="352" width="96" height="96" fill="#3F3FA4" />
+      <rect x="352" y="352" width="96" height="96" fill="#5453E0" />
+    </g>
+
+    <!-- Hi-res half: solid flat dark-purple sky + sun + layered geometric hills -->
+    <g clip-path="url(#up-hi)">
+      <rect x="64" y="64" width="384" height="384" fill="#2B2A64" />
+      <circle cx="350" cy="166" r="30" fill="#F7F7FF" />
+      <path d="M132 406 L254 244 C264 230 284 230 294 244 L344 312 L374 274 C384 260 402 260 412 274 L448 322 L448 448 L132 448 Z" fill="#6564E6" />
+      <path d="M214 448 L294 338 C302 326 318 326 326 338 L368 394 L394 362 C402 352 416 352 424 362 L448 394 L448 448 Z" fill="#9D9CFA" />
+    </g>
+
+    <!-- Subtle hairline diagonal seam -->
+    <line x1="64" y1="64" x2="448" y2="448" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="4" />
+  </g>
+
+  <!-- Crisp chartreuse 4-point sparkle accent -->
+  <path d="M408 42 C413 76 428 91 462 96 C428 101 413 116 408 150 C403 116 388 101 354 96 C388 91 403 76 408 42 Z" fill="#D2E815" />
+</svg>

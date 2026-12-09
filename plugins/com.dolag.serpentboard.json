@@ -6,6 +6,7 @@
   "version": "0.1.0",
   "runtimeMode": "unrestricted",
   "minSerpent": ">=0.3.12 <1.0.0",
+  "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpentboard.svg",
   "name": {
     "zh-CN": "Serpent画板",
     "en": "SerpentBoard"
