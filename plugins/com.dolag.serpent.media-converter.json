@@ -19,7 +19,8 @@
     {
       "platform": "any",
       "fileName": "com.dolag.serpent.media-converter-0.1.1-any.zip",
-      "sha256": "41e8ff5fbf837494fdfdb933cfd001e3c36c6d378f1504f3d5be5f1e38da3bb3"
+      "sha256": "41e8ff5fbf837494fdfdb933cfd001e3c36c6d378f1504f3d5be5f1e38da3bb3",
+      "sizeBytes": 32721
     }
   ]
 }

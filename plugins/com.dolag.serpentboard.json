@@ -19,7 +19,8 @@
     {
       "platform": "any",
       "fileName": "com.dolag.serpentboard-0.1.0-any.zip",
-      "sha256": "0d58d96bf975ca6067eae309e02fb2b3624047086ff90903d601b4da7c662366"
+      "sha256": "0d58d96bf975ca6067eae309e02fb2b3624047086ff90903d601b4da7c662366",
+      "sizeBytes": 218909
     }
   ]
 }
