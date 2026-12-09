@@ -1,0 +1,24 @@
+{
+  "id": "com.dolag.serpentboard",
+  "tier": "first-party",
+  "repo": "dolag233/Serpent-Plugin-SerpentBoard",
+  "releaseTag": "v0.1.0",
+  "version": "0.1.0",
+  "runtimeMode": "unrestricted",
+  "minSerpent": ">=0.3.12 <1.0.0",
+  "name": {
+    "zh-CN": "Serpent画板",
+    "en": "SerpentBoard"
+  },
+  "description": {
+    "zh-CN": "支持图片视频、自由绘制、批注与资源库联动的无限参考画板（.serpboard）。",
+    "en": "Infinite moodboard & review whiteboard (.serpboard) with Serpent asset linking, video freeze-frame, drawing, and annotations."
+  },
+  "assets": [
+    {
+      "platform": "any",
+      "fileName": "com.dolag.serpentboard-0.1.0-any.zip",
+      "sha256": "0d58d96bf975ca6067eae309e02fb2b3624047086ff90903d601b4da7c662366"
+    }
+  ]
+}
