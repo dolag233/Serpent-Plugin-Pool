@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T05:32:07.893Z",
+  "generatedAt": "2026-12-09T09:39:00.350Z",
   "plugins": [
     {
       "id": "com.dolag.serpent.image-upscaler",
@@ -109,6 +109,81 @@
           "fileName": "com.dolag.serpentboard-0.1.0-any.zip",
           "sha256": "0d58d96bf975ca6067eae309e02fb2b3624047086ff90903d601b4da7c662366",
           "sizeBytes": 218909
+        }
+      ]
+    },
+    {
+      "id": "com.serpent.preview-playlist",
+      "tier": "certified",
+      "repo": "Joyboy22333/serpent-preview-playlist",
+      "releaseTag": "v1.0.0",
+      "version": "1.0.0",
+      "runtimeMode": "restricted",
+      "minSerpent": "0.3.11",
+      "name": {
+        "zh-CN": "预览播放列表",
+        "en": "Preview Playlist"
+      },
+      "description": {
+        "zh-CN": "在 Serpent 视频查看器底部显示可展开的缩略图播放列表。需在 Windows x64 上使用带独立适配层的 Serpent 0.3.11。",
+        "en": "Switch videos using the thumbnail playlist. Requires the separately modified Serpent 0.3.11 host on Windows x64."
+      },
+      "assets": [
+        {
+          "platform": "win32-x64",
+          "fileName": "com.serpent.preview-playlist-1.0.0-win32-x64.zip",
+          "sha256": "c72a66cbf2784db21eab0343a6c273c10a90020529dd37f7b9a84ec02178de98",
+          "sizeBytes": 1984
+        }
+      ]
+    },
+    {
+      "id": "com.serpent.tag-hierarchy",
+      "tier": "certified",
+      "repo": "Joyboy22333/serpent-tag-hierarchy",
+      "releaseTag": "v1.0.0",
+      "version": "1.0.0",
+      "runtimeMode": "restricted",
+      "minSerpent": "0.3.11",
+      "name": {
+        "zh-CN": "标签层级",
+        "en": "Tag Hierarchy"
+      },
+      "description": {
+        "zh-CN": "在 Serpent 侧栏显示可展开的标签树，支持整理父子标签。需在 Windows x64 上使用带独立适配层的 Serpent 0.3.11。",
+        "en": "Organize parent and child tags in a collapsible tree. Requires the separately modified Serpent 0.3.11 host on Windows x64."
+      },
+      "assets": [
+        {
+          "platform": "win32-x64",
+          "fileName": "com.serpent.tag-hierarchy-1.0.0-win32-x64.zip",
+          "sha256": "2ef3b3e1cdc51bcd9b9221c7b835d365b71afaa734a6239ce4687184a03dd8ee",
+          "sizeBytes": 1942
+        }
+      ]
+    },
+    {
+      "id": "com.serpent.video-frame-marks",
+      "tier": "certified",
+      "repo": "Joyboy22333/serpent-video-frame-marks",
+      "releaseTag": "v1.0.0",
+      "version": "1.0.0",
+      "runtimeMode": "restricted",
+      "minSerpent": "0.3.11",
+      "name": {
+        "zh-CN": "视频帧标记",
+        "en": "Video Frame Marks"
+      },
+      "description": {
+        "zh-CN": "标记视频关键帧，在单选视频时从右侧详情栏查看缩略图和时间码。需在 Windows x64 上使用带独立适配层的 Serpent 0.3.11。",
+        "en": "Save and jump to marked frames, including from the selected video details panel. Requires the separately modified Serpent 0.3.11 host on Windows x64."
+      },
+      "assets": [
+        {
+          "platform": "win32-x64",
+          "fileName": "com.serpent.video-frame-marks-1.0.0-win32-x64.zip",
+          "sha256": "06cd51c80ee85aacaf4b135cd229f53a2b38eacea01819e689a95bdcde164da6",
+          "sizeBytes": 2008
         }
       ]
     }

@@ -1,0 +1,25 @@
+{
+  "id": "com.serpent.video-frame-marks",
+  "tier": "certified",
+  "repo": "Joyboy22333/serpent-video-frame-marks",
+  "releaseTag": "v1.0.0",
+  "version": "1.0.0",
+  "runtimeMode": "restricted",
+  "minSerpent": "0.3.11",
+  "name": {
+    "zh-CN": "视频帧标记",
+    "en": "Video Frame Marks"
+  },
+  "description": {
+    "zh-CN": "标记视频关键帧，在单选视频时从右侧详情栏查看缩略图和时间码。需在 Windows x64 上使用带独立适配层的 Serpent 0.3.11。",
+    "en": "Save and jump to marked frames, including from the selected video details panel. Requires the separately modified Serpent 0.3.11 host on Windows x64."
+  },
+  "assets": [
+    {
+      "platform": "win32-x64",
+      "fileName": "com.serpent.video-frame-marks-1.0.0-win32-x64.zip",
+      "sha256": "06cd51c80ee85aacaf4b135cd229f53a2b38eacea01819e689a95bdcde164da6",
+      "sizeBytes": 2008
+    }
+  ]
+}
