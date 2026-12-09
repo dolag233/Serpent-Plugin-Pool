@@ -1,0 +1,25 @@
+{
+  "id": "com.serpent.preview-playlist",
+  "tier": "certified",
+  "repo": "Joyboy22333/serpent-preview-playlist",
+  "releaseTag": "v1.0.0",
+  "version": "1.0.0",
+  "runtimeMode": "restricted",
+  "minSerpent": "0.3.11",
+  "name": {
+    "zh-CN": "预览播放列表",
+    "en": "Preview Playlist"
+  },
+  "description": {
+    "zh-CN": "在 Serpent 视频查看器底部显示可展开的缩略图播放列表。需在 Windows x64 上使用带独立适配层的 Serpent 0.3.11。",
+    "en": "Switch videos using the thumbnail playlist. Requires the separately modified Serpent 0.3.11 host on Windows x64."
+  },
+  "assets": [
+    {
+      "platform": "win32-x64",
+      "fileName": "com.serpent.preview-playlist-1.0.0-win32-x64.zip",
+      "sha256": "c72a66cbf2784db21eab0343a6c273c10a90020529dd37f7b9a84ec02178de98",
+      "sizeBytes": 1984
+    }
+  ]
+}
