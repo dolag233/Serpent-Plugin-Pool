@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T08:16:41.621Z",
+  "plugins": [
+    {
+      "id": "com.dolag.serpent.image-upscaler",
+      "tier": "first-party",
+      "repo": "dolag233/Serpent-Plugin-ImageUpscaler",
+      "releaseTag": "v0.1.0",
+      "version": "0.1.0",
+      "runtimeMode": "unrestricted",
+      "minSerpent": ">=0.1.0 <1.0.0",
+      "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpent.image-upscaler.svg",
+      "name": {
+        "zh-CN": "图像超分辨率",
+        "en": "Image Upscaler"
+      },
+      "description": {
+        "zh-CN": "使用 Upscayl NCNN 模型放大图片资产。",
+        "en": "Upscale image assets with Upscayl NCNN models."
+      },
+      "assets": [
+        {
+          "platform": "darwin-arm64",
+          "fileName": "com.dolag.serpent.image-upscaler-0.1.0-darwin-arm64.zip",
+          "sha256": "dd0306389214318c1c5665373442584ef7ea2d31c22ffb37f3aef0e24917a011",
+          "sizeBytes": 57565129
+        },
+        {
+          "platform": "win32-x64",
+          "fileName": "com.dolag.serpent.image-upscaler-0.1.0-win32-x64.zip",
+          "sha256": "cc21904d5d897b8f0df6557db39f8f5c0c6e5be1e140bcfb14df2389d2afaf23",
+          "sizeBytes": 50558818
+        }
+      ]
+    },
+    {
+      "id": "com.dolag.serpent.media-converter",
+      "tier": "first-party",
+      "repo": "dolag233/Serpent-Plugin-MediaConverter",
+      "releaseTag": "v0.1.1",
+      "version": "0.1.1",
+      "runtimeMode": "unrestricted",
+      "minSerpent": ">=0.1.0 <1.0.0",
+      "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpent.media-converter.svg",
+      "name": {
+        "zh-CN": "媒体转换器",
+        "en": "Media Converter"
+      },
+      "description": {
+        "zh-CN": "批量对多媒体资产进行压缩、转码",
+        "en": "Batch compress and transcode media assets."
+      },
+      "assets": [
+        {
+          "platform": "any",
+          "fileName": "com.dolag.serpent.media-converter-0.1.1-any.zip",
+          "sha256": "41e8ff5fbf837494fdfdb933cfd001e3c36c6d378f1504f3d5be5f1e38da3bb3",
+          "sizeBytes": 32721
+        }
+      ]
+    },
+    {
+      "id": "com.dolag.serpent.renamer",
+      "tier": "first-party",
+      "repo": "dolag233/Serpent-Plugin-Renamer",
+      "releaseTag": "v0.1.1",
+      "version": "0.1.1",
+      "runtimeMode": "unrestricted",
+      "minSerpent": ">=0.2.0 <1.0.0",
+      "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpent.renamer.svg",
+      "name": {
+        "zh-CN": "批量重命名",
+        "en": "Batch Renamer"
+      },
+      "description": {
+        "zh-CN": "预览并批量重命名选中的资产",
+        "en": "Preview and batch-rename selected assets."
+      },
+      "assets": [
+        {
+          "platform": "any",
+          "fileName": "com.dolag.serpent.renamer-0.1.1-any.zip",
+          "sha256": "e48067bb0cc3d8dabb88bf970f461be4bdf55f49b6b092035464b52aa4a33da0",
+          "sizeBytes": 12019
+        }
+      ]
+    },
+    {
+      "id": "com.dolag.serpentboard",
+      "tier": "first-party",
+      "repo": "dolag233/Serpent-Plugin-SerpentBoard",
+      "releaseTag": "v0.1.1",
+      "version": "0.1.1",
+      "runtimeMode": "unrestricted",
+      "minSerpent": ">=0.3.12 <1.0.0",
+      "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpentboard.svg",
+      "name": {
+        "zh-CN": "Serpent画板",
+        "en": "SerpentBoard"
+      },
+      "description": {
+        "zh-CN": "支持图片视频、自由绘制、批注与资源库联动的无限参考画板（.serpboard）。",
+        "en": "Infinite moodboard & review whiteboard (.serpboard) with Serpent asset linking, video freeze-frame, drawing, and annotations."
+      },
+      "assets": [
+        {
+          "platform": "any",
+          "fileName": "com.dolag.serpentboard-0.1.1-any.zip",
+          "sha256": "84dc6246005527401a8bdd164fb55880bec21f8a6cbb93bd2d073badd0410f32",
+          "sizeBytes": 243713
+        }
+      ]
+    }
+  ],
+  "removed": []
+}
