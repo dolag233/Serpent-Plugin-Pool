@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T05:32:07.893Z",
+  "generatedAt": "2026-12-19T07:48:45.402Z",
   "plugins": [
     {
       "id": "com.dolag.serpent.image-upscaler",
@@ -90,8 +90,8 @@
       "id": "com.dolag.serpentboard",
       "tier": "first-party",
       "repo": "dolag233/Serpent-Plugin-SerpentBoard",
-      "releaseTag": "v0.1.0",
-      "version": "0.1.0",
+      "releaseTag": "v0.1.1",
+      "version": "0.1.1",
       "runtimeMode": "unrestricted",
       "minSerpent": ">=0.3.12 <1.0.0",
       "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpentboard.svg",
@@ -106,9 +106,9 @@
       "assets": [
         {
           "platform": "any",
-          "fileName": "com.dolag.serpentboard-0.1.0-any.zip",
-          "sha256": "0d58d96bf975ca6067eae309e02fb2b3624047086ff90903d601b4da7c662366",
-          "sizeBytes": 218909
+          "fileName": "com.dolag.serpentboard-0.1.1-any.zip",
+          "sha256": "84dc6246005527401a8bdd164fb55880bec21f8a6cbb93bd2d073badd0410f32",
+          "sizeBytes": 243713
         }
       ]
     }
