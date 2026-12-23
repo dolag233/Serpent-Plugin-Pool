@@ -1,0 +1,27 @@
+{
+  "id": "com.serpent.image-dedup",
+  "tier": "certified",
+  "repo": "SodaCodeSave/Serpent-Plugin-ImageDeduplicator",
+  "releaseTag": "v1.0.0",
+  "version": "1.0.0",
+  "runtimeMode": "unrestricted",
+  "minSerpent": ">=0.1.0 <1.0.0",
+  "author": "SodaCodeSave",
+  "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.serpent.image-dedup.svg",
+  "name": {
+    "zh-CN": "图片去重",
+    "en": "Image Deduplicator"
+  },
+  "description": {
+    "zh-CN": "基于感知哈希识别重复图片，按分辨率与锐度保留最清晰的一张，预览确认后将其余移入回收站。",
+    "en": "Find duplicate images by perceptual hash, keep the sharpest highest-resolution copy, and move the rest to trash after preview."
+  },
+  "assets": [
+    {
+      "platform": "any",
+      "fileName": "com.serpent.image-dedup-1.0.0-any.zip",
+      "sha256": "a610d9da192092311d56322d4c501c217fdc71527208ebd236a4554be165deab",
+      "sizeBytes": 20265
+    }
+  ]
+}

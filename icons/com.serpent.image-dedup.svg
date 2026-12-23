@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 36 440 440" width="512" height="512" fill="none">
+  <defs>
+    <clipPath id="dedup-back">
+      <rect x="104" y="96" width="240" height="196" rx="28" />
+    </clipPath>
+    <clipPath id="dedup-front">
+      <rect x="172" y="164" width="240" height="196" rx="28" />
+    </clipPath>
+  </defs>
+
+  <!-- Borderless solid flat dark-purple tile -->
+  <rect x="64" y="64" width="384" height="384" rx="68" fill="#2B2A64" />
+  <rect x="65" y="65" width="382" height="382" rx="67" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2" />
+
+  <!-- Receding duplicate copy -->
+  <g clip-path="url(#dedup-back)">
+    <rect x="104" y="96" width="240" height="196" fill="#3F3FA4" />
+    <circle cx="286" cy="140" r="20" fill="#6564E6" />
+    <path d="M104 292 L178 212 L226 260 L266 220 L344 292 Z" fill="#5453E0" />
+  </g>
+  <rect x="104" y="96" width="240" height="196" rx="28" stroke="#9D9CFA" stroke-opacity="0.35" stroke-width="4" />
+
+  <!-- Kept sharpest copy -->
+  <g clip-path="url(#dedup-front)">
+    <rect x="172" y="164" width="240" height="196" fill="#5453E0" />
+    <circle cx="356" cy="222" r="22" fill="#F7F7FF" />
+    <path d="M172 360 L246 280 L294 328 L334 288 L412 360 Z" fill="#6564E6" />
+    <path d="M236 360 L294 302 L332 340 L358 314 L412 360 Z" fill="#9D9CFA" />
+  </g>
+  <rect x="173" y="165" width="238" height="194" rx="27" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+
+  <!-- Chartreuse keep-one confirmation badge -->
+  <circle cx="376" cy="374" r="54" fill="#D2E815" />
+  <path d="M348 374 L368 394 L406 352" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
