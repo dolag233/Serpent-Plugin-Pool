@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:22:07.618Z",
+  "generatedAt": "2026-12-23T19:26:22.568Z",
   "plugins": [
     {
       "id": "com.dolag.serpent.image-upscaler",
@@ -134,8 +134,8 @@
         {
           "platform": "any",
           "fileName": "com.serpent.image-dedup-1.0.0-any.zip",
-          "sha256": "a610d9da192092311d56322d4c501c217fdc71527208ebd236a4554be165deab",
-          "sizeBytes": 20265
+          "sha256": "44e7d32b8a86e10268eedb6eb97b07bec98642d200e8a6267cd638039284218e",
+          "sizeBytes": 20262
         }
       ]
     },
@@ -161,8 +161,8 @@
         {
           "platform": "any",
           "fileName": "com.serpent.trim-transparent-1.0.0-any.zip",
-          "sha256": "795b53ff6ac951b987c94a7a67935eda0a8ca2b2fb5f4aa6ee490befe9a199f8",
-          "sizeBytes": 22135
+          "sha256": "411bccc1d09ff7c14146f7b92b9860d8abace1cd76bedfacda96f5d873a8e200",
+          "sizeBytes": 22132
         }
       ]
     }
