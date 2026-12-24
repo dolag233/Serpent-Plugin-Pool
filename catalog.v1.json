@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T07:48:45.402Z",
+  "generatedAt": "2026-12-24T07:25:31.642Z",
   "plugins": [
     {
       "id": "com.dolag.serpent.image-upscaler",
@@ -109,6 +109,60 @@
           "fileName": "com.dolag.serpentboard-0.1.1-any.zip",
           "sha256": "84dc6246005527401a8bdd164fb55880bec21f8a6cbb93bd2d073badd0410f32",
           "sizeBytes": 243713
+        }
+      ]
+    },
+    {
+      "id": "com.serpent.image-dedup",
+      "tier": "certified",
+      "repo": "SodaCodeSave/Serpent-Plugin-ImageDeduplicator",
+      "releaseTag": "v1.1.0",
+      "version": "1.1.0",
+      "runtimeMode": "unrestricted",
+      "minSerpent": ">=0.4.1 <1.0.0",
+      "author": "SodaCodeSave",
+      "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.serpent.image-dedup.svg",
+      "name": {
+        "zh-CN": "图片去重",
+        "en": "Image Deduplicator"
+      },
+      "description": {
+        "zh-CN": "基于感知哈希和 SHA-256 识别重复图片，支持本机增量缓存、完全重复模式和预览确认，保留清晰度最高的图片。",
+        "en": "Find duplicate images using perceptual hashes and SHA-256, with local incremental caching, exact-match mode and preview confirmation."
+      },
+      "assets": [
+        {
+          "platform": "any",
+          "fileName": "com.serpent.image-dedup-1.1.0-any.zip",
+          "sha256": "fa58109d941ac85c1b085efc3307e0b5b80bca8475ebd6d70dd3994cb97338e6",
+          "sizeBytes": 29716
+        }
+      ]
+    },
+    {
+      "id": "com.serpent.trim-transparent",
+      "tier": "certified",
+      "repo": "SodaCodeSave/Serpent-Plugin-TrimBorders",
+      "releaseTag": "v1.0.0",
+      "version": "1.0.0",
+      "runtimeMode": "unrestricted",
+      "minSerpent": ">=0.1.0 <1.0.0",
+      "author": "SodaCodeSave",
+      "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.serpent.trim-transparent.svg",
+      "name": {
+        "zh-CN": "裁剪透明边/白边",
+        "en": "Trim Transparent & White Borders"
+      },
+      "description": {
+        "zh-CN": "自动检测并去除图片四周多余的透明边框或白边，预览对比后原地覆盖保存。",
+        "en": "Detect and remove excess transparent or white borders on all four sides, preview the result, and replace the asset in place."
+      },
+      "assets": [
+        {
+          "platform": "any",
+          "fileName": "com.serpent.trim-transparent-1.0.0-any.zip",
+          "sha256": "411bccc1d09ff7c14146f7b92b9860d8abace1cd76bedfacda96f5d873a8e200",
+          "sizeBytes": 22132
         }
       ]
     }
