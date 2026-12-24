@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:26:22.568Z",
+  "generatedAt": "2026-12-24T07:25:31.642Z",
   "plugins": [
     {
       "id": "com.dolag.serpent.image-upscaler",
@@ -116,10 +116,10 @@
       "id": "com.serpent.image-dedup",
       "tier": "certified",
       "repo": "SodaCodeSave/Serpent-Plugin-ImageDeduplicator",
-      "releaseTag": "v1.0.0",
-      "version": "1.0.0",
+      "releaseTag": "v1.1.0",
+      "version": "1.1.0",
       "runtimeMode": "unrestricted",
-      "minSerpent": ">=0.1.0 <1.0.0",
+      "minSerpent": ">=0.4.1 <1.0.0",
       "author": "SodaCodeSave",
       "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.serpent.image-dedup.svg",
       "name": {
@@ -127,15 +127,15 @@
         "en": "Image Deduplicator"
       },
       "description": {
-        "zh-CN": "基于感知哈希识别重复图片，按分辨率与锐度保留最清晰的一张，预览确认后将其余移入回收站。",
-        "en": "Find duplicate images by perceptual hash, keep the sharpest highest-resolution copy, and move the rest to trash after preview."
+        "zh-CN": "基于感知哈希和 SHA-256 识别重复图片，支持本机增量缓存、完全重复模式和预览确认，保留清晰度最高的图片。",
+        "en": "Find duplicate images using perceptual hashes and SHA-256, with local incremental caching, exact-match mode and preview confirmation."
       },
       "assets": [
         {
           "platform": "any",
-          "fileName": "com.serpent.image-dedup-1.0.0-any.zip",
-          "sha256": "44e7d32b8a86e10268eedb6eb97b07bec98642d200e8a6267cd638039284218e",
-          "sizeBytes": 20262
+          "fileName": "com.serpent.image-dedup-1.1.0-any.zip",
+          "sha256": "fa58109d941ac85c1b085efc3307e0b5b80bca8475ebd6d70dd3994cb97338e6",
+          "sizeBytes": 29716
         }
       ]
     },
