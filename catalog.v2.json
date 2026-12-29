@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T08:16:41.621Z",
+  "generatedAt": "2026-12-29T14:22:15.827Z",
   "plugins": [
     {
       "id": "com.dolag.serpent.image-upscaler",
@@ -64,8 +64,8 @@
       "id": "com.dolag.serpent.renamer",
       "tier": "first-party",
       "repo": "dolag233/Serpent-Plugin-Renamer",
-      "releaseTag": "v0.1.1",
-      "version": "0.1.1",
+      "releaseTag": "v0.1.2",
+      "version": "0.1.2",
       "runtimeMode": "unrestricted",
       "minSerpent": ">=0.2.0 <1.0.0",
       "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpent.renamer.svg",
@@ -80,9 +80,9 @@
       "assets": [
         {
           "platform": "any",
-          "fileName": "com.dolag.serpent.renamer-0.1.1-any.zip",
-          "sha256": "e48067bb0cc3d8dabb88bf970f461be4bdf55f49b6b092035464b52aa4a33da0",
-          "sizeBytes": 12019
+          "fileName": "com.dolag.serpent.renamer-0.1.2-any.zip",
+          "sha256": "d3b43fea78ca768ab9b82b82dab167d7f590222935be365114856da0229a5bcc",
+          "sizeBytes": 12672
         }
       ]
     },
