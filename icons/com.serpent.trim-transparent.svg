@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 36 440 440" width="512" height="512" fill="none">
+  <defs>
+    <clipPath id="trim-content">
+      <rect x="156" y="156" width="200" height="200" rx="24" />
+    </clipPath>
+  </defs>
+
+  <!-- Borderless solid flat dark-purple tile -->
+  <rect x="64" y="64" width="384" height="384" rx="68" fill="#2B2A64" />
+  <rect x="65" y="65" width="382" height="382" rx="67" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2" />
+
+  <!-- Excess transparent border band -->
+  <rect x="100" y="100" width="312" height="312" rx="36" fill="#9D9CFA" fill-opacity="0.14" stroke="#9D9CFA" stroke-opacity="0.45" stroke-width="6" stroke-dasharray="26 20" />
+
+  <!-- Trimmed image content -->
+  <g clip-path="url(#trim-content)">
+    <rect x="156" y="156" width="200" height="200" fill="#5453E0" />
+    <circle cx="310" cy="208" r="18" fill="#F7F7FF" />
+    <path d="M156 356 L218 284 L260 326 L296 290 L356 356 Z" fill="#6564E6" />
+    <path d="M206 356 L258 306 L296 342 L326 314 L356 356 Z" fill="#9D9CFA" />
+  </g>
+  <rect x="157" y="157" width="198" height="198" rx="23" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+
+  <!-- Chartreuse crop corner marks -->
+  <path d="M134 180 L134 134 L180 134" stroke="#D2E815" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M332 134 L378 134 L378 180" stroke="#D2E815" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M378 332 L378 378 L332 378" stroke="#D2E815" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M180 378 L134 378 L134 332" stroke="#D2E815" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
