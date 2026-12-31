@@ -5,7 +5,7 @@
   "releaseTag": "v0.1.2",
   "version": "0.1.2",
   "runtimeMode": "unrestricted",
-  "minSerpent": ">=0.3.12 <1.0.0",
+  "minSerpent": ">=0.3.13 <1.0.0",
   "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpentboard.svg",
   "name": {
     "zh-CN": "Serpent画板",
@@ -21,6 +21,23 @@
       "fileName": "com.dolag.serpentboard-0.1.2-any.zip",
       "sha256": "21abefac949041c45117984e253b9ea21779f3d7c5889df200c1cb45dc5d2af2",
       "sizeBytes": 243884
+    }
+  ],
+  "releases": [
+    {
+      "version": "0.1.0",
+      "releaseTag": "v0.1.0",
+      "minSerpent": ">=0.3.12 <=0.4.0",
+      "runtimeMode": "unrestricted",
+      "assets": [
+        {
+          "platform": "any",
+          "fileName": "com.dolag.serpentboard-0.1.0-any.zip",
+          "sha256": "0d58d96bf975ca6067eae309e02fb2b3624047086ff90903d601b4da7c662366",
+          "sizeBytes": 218909
+        }
+      ],
+      "v1Fallback": true
     }
   ]
 }

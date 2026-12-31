@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 
+import { availableToV1, retainHistory, projectCatalogEntry } from './compatibility.mjs';
 import { createHash } from 'node:crypto';
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -51,8 +52,10 @@ function projectV1LocalizedText(record, maxLength) {
   return { 'zh-CN': zh, en };
 }
 
-function projectV1Entry(entry) {
-  if (!V1_TIERS.has(entry.tier)) return undefined;
+function projectV1Entry(source) {
+  const fallback = source.releases?.find(item => item.v1Fallback);
+  const entry = fallback ? { ...source, ...fallback } : source;
+  if (!V1_TIERS.has(entry.tier) || !availableToV1(entry.minSerpent)) return undefined;
   const runtimeMode = normalizeV1RuntimeMode(entry.runtimeMode);
   if (runtimeMode === undefined) return undefined;
   const name = projectV1LocalizedText(entry.name, 160);
@@ -88,6 +91,13 @@ function projectV1Entry(entry) {
   if (typeof entry.author === 'string' && entry.author.length >= 1 && entry.author.length <= 160) {
     projected.author = entry.author;
   }
+  // Older clients show only the description, so make exceptional minimums visible.
+  const bounds = /^>=(\d+\.\d+\.\d+)\s+<=(\d+\.\d+\.\d+)$/u.exec(entry.minSerpent);
+  if (bounds) {
+    const range = 'Serpent ' + bounds[1] + '–' + bounds[2];
+    description['zh-CN'] = (description['zh-CN'].replace(/。$/u, '') + '（适用于 ' + range + '）').slice(0, 2000);
+    description.en = (description.en + ' Supports ' + range + '.').slice(0, 2000);
+  }
   projected.name = name;
   projected.description = description;
   projected.assets = assets;
@@ -104,12 +114,33 @@ function projectV1Removed(entry) {
   };
 }
 
+// Match Serpent's manifest grammar, including prerelease and build identifiers.
+const semverPattern = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/u;
+function validVersion(value) {
+  const match = typeof value === 'string' && semverPattern.exec(value);
+  return Boolean(match && !match[4]?.split('.').some(id => /^0[0-9]+$/u.test(id)));
+}
+
 const pluginFiles = readdirSync(pluginsDirectory)
   .filter((name) => name.endsWith('.json'))
   .sort();
 
+const previous = new Map();
+if (existsSync(v2CatalogPath)) {
+  const bytes = readFileSync(v2CatalogPath);
+  const digest = readFileSync(v2CatalogPath + '.sha256', 'utf8').trim().split(/\s+/u)[0];
+  if (createHash('sha256').update(bytes).digest('hex') !== digest) throw new Error('Previous catalog digest mismatch.');
+  for (const item of JSON.parse(bytes).plugins) previous.set(item.id, item);
+}
+const updates = new Map();
 const plugins = pluginFiles.map((fileName) => {
-  const entry = JSON.parse(readFileSync(path.join(pluginsDirectory, fileName), 'utf8'));
+  const source = path.join(pluginsDirectory, fileName);
+  const input = JSON.parse(readFileSync(source, 'utf8'));
+  const entry = retainHistory(input, previous.get(input.id), !check && process.argv.includes('--correct-range'));
+  if (JSON.stringify(entry) !== JSON.stringify(input)) {
+    if (check) throw new Error(entry.id + ' is missing previous compatibility pins. Run npm run catalog.');
+    updates.set(source, JSON.stringify(entry, null, 2) + '\n');
+  }
   const expected = `${entry.id}.json`;
   if (fileName !== expected) {
     throw new Error(`${fileName} must be named ${expected}`);
@@ -117,7 +148,37 @@ const plugins = pluginFiles.map((fileName) => {
   if (!Array.isArray(entry.assets) || entry.assets.length === 0) {
     throw new Error(`${entry.id} must declare at least one Release asset.`);
   }
-  return entry;
+  const releases = entry.releases ?? [];
+  if (!Array.isArray(releases) || releases.length > 64) {
+    throw new Error(entry.id + ' may specify up to 64 alternate releases.');
+  }
+  if (releases.filter(r => r.v1Fallback).length > 1 || entry.v1Fallback !== undefined) {
+    throw new Error(entry.id + ' may only mark one historical release as a V1 fallback.');
+  }
+  const versions = new Set();
+  const releaseTags = new Set();
+  for (const pin of [entry, ...releases]) {
+    const range = pin === entry ? pin.minSerpent ?? '*' : pin.minSerpent;
+    if (!validVersion(pin.version) || versions.has(pin.version) || releaseTags.has(pin.releaseTag)
+      || typeof pin.releaseTag !== 'string' || !pin.releaseTag.trim() || pin.releaseTag.length > 255
+      || !['restricted', 'unrestricted'].includes(pin.runtimeMode)
+      || typeof range !== 'string' || range.length > 64
+      || (range !== '*' && !range.split('||').every(part => part.trim().split(/\s+/u)
+        .every(term => validVersion(term.replace(/^(?:>=|<=|>|<|=)/u, '')))))) {
+      throw new Error(entry.id + ' has an invalid or duplicate release pin ' + pin.version);
+    }
+    versions.add(pin.version);
+    releaseTags.add(pin.releaseTag);
+    if (!Array.isArray(pin.assets) || pin.assets.length === 0 || pin.assets.length > 16
+      || new Set(pin.assets.map(asset => asset.platform)).size !== pin.assets.length
+      || pin.assets.some(asset => !V1_PLATFORM_TOKENS.has(asset.platform)
+        || asset.fileName !== entry.id + '-' + pin.version + '-' + asset.platform + '.zip'
+        || !/^[a-f0-9]{64}$/u.test(asset.sha256)
+        || (asset.sizeBytes !== undefined && !(Number.isSafeInteger(asset.sizeBytes) && asset.sizeBytes > 0)))) {
+      throw new Error(entry.id + ' has invalid assets for ' + pin.version);
+    }
+  }
+  return projectCatalogEntry(entry);
 });
 
 const ids = plugins.map((entry) => entry.id);
@@ -198,6 +259,7 @@ if (check) {
   process.exit(0);
 }
 
+for (const [file, contents] of updates) writeFileSync(file, contents, 'utf8');
 for (const { catalogPath, catalog } of snapshots) {
   const { serialized, digest } = serializeCatalog(catalog);
   const digestPath = `${catalogPath}.sha256`;
