@@ -1,0 +1,26 @@
+{
+  "id": "com.dolag.serpent.autonaming",
+  "tier": "first-party",
+  "repo": "dolag233/Serpent-Plugin-AutoNaming",
+  "runtimeMode": "unrestricted",
+  "icon": "https://raw.githubusercontent.com/dolag233/Serpent-Plugin-Pool/main/icons/com.dolag.serpent.autonaming.svg",
+  "name": {
+    "zh-CN": "自动命名",
+    "en": "Auto Naming"
+  },
+  "description": {
+    "zh-CN": "为新加入的文件自动命名，可统一使用默认规则，也可按文件夹自定义。",
+    "en": "Name new files automatically in all managed folders or only in selected folders."
+  },
+  "version": "1.0.0",
+  "releaseTag": "v1.0.0",
+  "assets": [
+    {
+      "platform": "any",
+      "fileName": "com.dolag.serpent.autonaming-1.0.0-any.zip",
+      "sha256": "188a1bd4a8efce9ecbe50badadedd432d8cbe4dd1b34d4356f49eab38fc70050",
+      "sizeBytes": 8694
+    }
+  ],
+  "minSerpent": ">=0.4.3 <1.0.0"
+}
